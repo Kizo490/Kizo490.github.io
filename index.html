@@ -1,12 +1,85 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
- <meta charset="UTF-8">
- <title>Moja Wizytówka</title>
- <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja Wizytówka | Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome dla ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Podłączenie Twojego pliku ze stylami -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
- <header><h1>Moja Wizytówka - Portfolio</h1></header>
- <main>Moja wizytówka...</main>
+
+    <!-- Nawigacja ze stylem Glassmorphism -->
+    <nav class="glass-nav">
+        <div class="logo">Jan <span>Kowalski</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Start</a></li>
+            <li><a href="#about">O mnie</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sekcja Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Cześć, jestem Jan!</h1>
+            <!-- Animowany tekst z JS -->
+            <h2 class="typing-text">Tworzę <span id="typewriter"></span><span class="cursor">|</span></h2>
+            <p>Projektuję i koduję nowoczesne, szybkie i piękne strony internetowe, które przyciągają uwagę i budują markę.</p>
+            <a href="#contact" class="btn">Skontaktuj się</a>
+        </div>
+        
+        <!-- Dekoracyjne kule w tle (Glassmorphism) -->
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </section>
+
+    <!-- Sekcja O mnie -->
+    <section id="about" class="about">
+        <div class="section-title reveal">
+            <h2>Poznaj <span>Mnie</span></h2>
+        </div>
+        <div class="about-cards">
+            <div class="card glass-card reveal">
+                <i class="fa-solid fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Używam najnowszych technologii, takich jak HTML5, CSS3, JavaScript oraz nowoczesnych frameworków, aby budować niezawodne aplikacje.</p>
+            </div>
+            <div class="card glass-card reveal">
+                <i class="fa-solid fa-palette"></i>
+                <h3>UI/UX Design</h3>
+                <p>Każdy projekt traktuję jako dzieło sztuki. Dbam o użyteczność, dostępność i perfekcyjny wygląd na każdym urządzeniu.</p>
+            </div>
+            <div class="card glass-card reveal">
+                <i class="fa-solid fa-rocket"></i>
+                <h3>Optymalizacja</h3>
+                <p>Wydajność to podstawa. Moje strony ładują się błyskawicznie, co gwarantuje świetne wrażenia użytkownika.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sekcja Kontakt -->
+    <section id="contact" class="contact">
+        <div class="glass-card contact-box reveal">
+            <h2>Porozmawiajmy o Twoim projekcie</h2>
+            <p>Jesteś gotowy na współpracę? Znajdziesz mnie na poniższych platformach:</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Jan Kowalski. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+    <!-- Podłączenie Twojego pliku ze skryptami -->
+    <script src="script.js"></script>
 </body>
 </html>
